@@ -1,6 +1,6 @@
 # 09 第一天完整示例：规则文件
 
-> 版本：2.0.0 ｜ 适用 Skill：fde-mentor
+> 版本：2.1.0 ｜ 适用 Skill：fde-mentor
 
 ## 目的
 

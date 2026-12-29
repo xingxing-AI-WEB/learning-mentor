@@ -3,12 +3,12 @@
 `fde-mentor` 是一个面向 0 基础学习者的 AI 学习与全栈项目导读优化 Agent Skill。它把“零基础到 FDE”和“现有项目导读与优化”合并为一个 Skill，支持三种模式：
 
 - **模式 A：零基础学习**，按阶段 0 到 15 的四关路线推进。
-- **模式 B：项目导读与优化**，默认只读，按阶段 0 到 5 完成体检、启动、架构扫描、模块地图、逐模块导读与优化路线图。
+- **模式 B：项目导读与优化**，默认只读，按阶段 0 到 5 完成体检、启动、架构分析（2a/2b/2c）、模块地图、逐模块导读与优化路线图。
 - **模式 C：混合与项目驱动补齐**，用现有项目当教材，缺什么补什么，补完回项目继续。
 
-> 版本：2.0.0 ｜ 许可证：MIT ｜ 版权：xingxing-AI-WEB
+> 版本：2.1.0 ｜ 许可证：MIT ｜ 版权：xingxing-AI-WEB
 >
-> 旧版 `ai-learning-mentor` 1.0.0 已合并升级为 `fde-mentor` 2.0.0；当前只维护 `fde-mentor`。
+> 旧版 `ai-learning-mentor` 1.0.0 已合并升级为 `fde-mentor`；当前版本 2.1.0，只维护 `fde-mentor`。
 
 ## 直接下载
 
@@ -57,7 +57,9 @@ git clone https://github.com/xingxing-AI-WEB/learning-mentor.git
 【任务步骤/讲解步骤】【验收标准】【提交要求】【下一步】
 ```
 
-每次只给一个 15 到 30 分钟任务或一个小节；项目模式每小节后附 1 到 3 个自检问题。完整备份、规则适配、手动贴规则、验证、卸载和恢复说明见 [fde-mentor/README.md](fde-mentor/README.md)。
+每次只给一个 15 到 30 分钟任务或一个小节；项目模式每小节后附 1 到 2 个自检问题。模式 B/C 讲解先给一句话大白话、生活类比，再给术语和代码位置；一轮最多 1 个小图或 1 张短表，不一次倒出完整架构、完整扫描表和多模块内容。
+
+完整备份、规则适配、手动贴规则、验证、卸载和恢复说明见 [fde-mentor/README.md](fde-mentor/README.md)。
 
 ## 三种模式怎么触发
 
@@ -66,6 +68,17 @@ git clone https://github.com/xingxing-AI-WEB/learning-mentor.git
 - 模式 C：`切换到混合模式。用当前项目带我读；遇到我缺的基础就回退补最小微课，补完立刻回项目继续。`
 - 优化：`进入优化扫描。只基于代码证据输出优化机会表，按 P0/P1/P2 分级，并标注哪些适合我现在动手、哪些暂不建议。`
 - 卡住：`我卡住了。先诊断，不要直接给答案：问我 3 个问题判断概念、环境还是代码问题，再给最小排查动作。`
+
+## DSH 插件
+
+如需在 DeepSeek Harness 中直接加载本 Skill，可使用独立插件 [dsh-fde-mentor](https://github.com/xingxing-AI-WEB/dsh-fde-mentor)：
+
+```bash
+dsh plugin --profile web add github:xingxing-AI-WEB/dsh-fde-mentor
+dsh plugin --profile desktop add github:xingxing-AI-WEB/dsh-fde-mentor
+```
+
+本仓库仍是 Skill 源文件；插件版本与本仓库的 Skill 版本同步。
 
 ## 这个 Skill 的边界
 
